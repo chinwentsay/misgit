@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Git 小學堂 ✨</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="logo">🐣</span>
+      <h1>Git 小學堂</h1>
+    </div>
+    <p class="tagline">用最可愛的方式，學最強大的版本控制！</p>
+  </header>
+
+  <main class="container">
+    <aside class="sidebar">
+      <div class="search-box">
+        <input id="search" type="text" placeholder="搜尋指令或關鍵字..." />
+      </div>
+      <nav class="command-list" id="commandList">
+        <!-- 由 JS 動態產生 -->
+      </nav>
+      <div class="download-card">
+        <h3>下載網頁語法</h3>
+        <p>將此專案打包成 zip 檔，或直接從下方複製原始碼。</p>
+        <button id="downloadBtn" class="btn primary">下載 .zip</button>
+      </div>
+    </aside>
+
+    <section class="content">
+      <div class="intro">
+        <h2>開始探索 Git 🧭</h2>
+        <p>
+          左側選單有常用指令：<strong>add</strong>、<strong>commit</strong>、<strong>push</strong>、
+          <strong>pull</strong>、<strong>revert</strong>、<strong>checkout</strong>、<strong>merge</strong>。
+          點擊即可查看用途、情境與範例。
+        </p>
+      </div>
+
+      <article id="detail">
+        <!-- 由 JS 動態載入選中的指令內容 -->
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Made with 💖 & pastel vibes — 學習愉快！</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
